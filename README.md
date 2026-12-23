@@ -44,6 +44,11 @@
 
 ### ⚡ Power & Energy Systems
 
+🏙 **500 kV Corridor Transfer Study (PSS/E)**  
+Three-person team project. Studied how much power a long corridor can carry before the voltage collapses, and compared two upgrades.  
+🛠 Tools: PSS/E  
+📄 [Project page](https://minjekim7788.github.io/engineering-portfolio/work/transfer-500kv/)
+
 🔋 **DER Interconnection Impact Study**  
 Simulated a 15 kW solar + battery system in CYME. Analyzed voltage rise and protection.  
 🛠 Tools: CYME, Excel, Python  
@@ -59,6 +64,10 @@ Tested a motor, a transformer and a three-phase transformer, and explained the r
 📄 [Motor](https://minjekim7788.github.io/engineering-portfolio/work/motor-test/) · [Transformer](https://minjekim7788.github.io/engineering-portfolio/work/transformer-test/) · [Three-phase transformer](https://minjekim7788.github.io/engineering-portfolio/work/three-phase-test/)
 
 ### 🛠 Mechanical & CAD Design
+
+🚁 **Drone Gripper Design**  
+Design proposal for a student drone team: three holders that set a load down before letting go.  
+📄 [Project page](https://minjekim7788.github.io/engineering-portfolio/work/drone-gripper/)
 
 🧱 **Bakery Conveyor Machine**  
 Designed a custom conveyor system for bakery equipment. Focused on DFM and material selection.  
