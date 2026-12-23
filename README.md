@@ -18,6 +18,12 @@
 ## 🆕 Latest Work (updated daily)
 
 <!-- latest:start -->
+| [Pelton wheel: bucket speed, flow and power](https://minjekim7788.github.io/engineering-portfolio/projects/pelton-wheel/) | [Single line-to-ground fault current](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/) | [Rotor swing during a fault](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/) |
+| --- | --- | --- |
+| [![Pelton wheel: bucket speed, flow and power](https://minjekim7788.github.io/engineering-portfolio/projects/pelton-wheel/preview.png)](https://minjekim7788.github.io/engineering-portfolio/projects/pelton-wheel/) | [![Single line-to-ground fault current](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/preview.png)](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/) | [![Rotor swing during a fault](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/preview.png)](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/) |
+| A Pelton wheel turns a fast water jet into shaft power. This page finds the flow and head needed for a chosen power, and the wheel speed that would get the most from that jet. | One phase of a power line touches ground. This page finds the current that flows into the fault and compares it with a three-phase fault at the same bus. | A fault stops a generator from sending power, so its rotor speeds up. This page shows how far the rotor angle moves before the breaker clears the fault. |
+
+**3 interactive pages so far:** Power systems (1), Protection and faults (1), Renewable energy (1). Last added 2026-12-22. Built with AI help (Claude).
 <!-- latest:end -->
 
 ---
