@@ -39,6 +39,7 @@
 - [PLC simulator](https://minjekim7788.github.io/engineering-portfolio/labs/plc-pump/): live ladder logic with safety tests
 - [A year on Ontario's grid](https://minjekim7788.github.io/engineering-portfolio/labs/ontario-grid/): real data, updated daily
 - [A 3-minute talk](https://minjekim7788.github.io/engineering-portfolio/labs/talk-60hz/): why the grid hums at 60 Hz
+- [Signal lab](https://minjekim7788.github.io/engineering-portfolio/labs/signal-lab/): hear what happens when a meter samples too slowly
 
 
 ### ⚡ Power & Energy Systems
@@ -52,6 +53,10 @@ Simulated a 15 kW solar + battery system in CYME. Analyzed voltage rise and pr
 Created a feeder model in ETAP, analyzed voltage drops and optimized capacitor placement.  
 🛠 Tools: ETAP, PowerWorld  
 📄 [Project page](https://minjekim7788.github.io/engineering-portfolio/work/feeder-capacitor/)
+
+🔬 **Lab Tests with Real Readings**  
+Tested a motor, a transformer and a three-phase transformer, and explained the results.  
+📄 [Motor](https://minjekim7788.github.io/engineering-portfolio/work/motor-test/) · [Transformer](https://minjekim7788.github.io/engineering-portfolio/work/transformer-test/) · [Three-phase transformer](https://minjekim7788.github.io/engineering-portfolio/work/three-phase-test/)
 
 ### 🛠 Mechanical & CAD Design
 
