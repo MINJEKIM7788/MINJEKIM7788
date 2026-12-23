@@ -33,6 +33,8 @@
 
 ⚡ **[Interactive engineering portfolio](https://minjekim7788.github.io/engineering-portfolio/)**: animated power, electrical and mechanical calculations
 
+🔌 **[Electrical map](https://minjekim7788.github.io/engineering-portfolio/electrical/)**: circuits, wires, electrical code, protection, machines, symbols and key words in one place
+
 🎮 **Try it yourself**
 - [Grid control room](https://minjekim7788.github.io/engineering-portfolio/labs/control-room/): a 3D game where you keep a city at 60 Hz
 - [Power flow solver](https://minjekim7788.github.io/engineering-portfolio/labs/power-flow/): checked against the published IEEE 14-bus answers
