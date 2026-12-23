@@ -33,6 +33,13 @@
 
 ⚡ **[Interactive engineering portfolio](https://minjekim7788.github.io/engineering-portfolio/)**: animated power, electrical and mechanical calculations
 
+🎮 **Try it yourself**
+- [Grid control room](https://minjekim7788.github.io/engineering-portfolio/labs/control-room/): a 3D game where you keep a city at 60 Hz
+- [Power flow solver](https://minjekim7788.github.io/engineering-portfolio/labs/power-flow/): checked against the published IEEE 14-bus answers
+- [PLC simulator](https://minjekim7788.github.io/engineering-portfolio/labs/plc-pump/): live ladder logic with safety tests
+- [A year on Ontario's grid](https://minjekim7788.github.io/engineering-portfolio/labs/ontario-grid/): real data, updated daily
+- [A 3-minute talk](https://minjekim7788.github.io/engineering-portfolio/labs/talk-60hz/): why the grid hums at 60 Hz
+
 
 ### ⚡ Power & Energy Systems
 
