@@ -17,6 +17,9 @@
 
 ## 📁 Portfolio Projects
 
+⚡ **[Interactive engineering portfolio](https://minjekim7788.github.io/engineering-portfolio/)**: animated power, electrical and mechanical calculations
+
+
 ### ⚡ Power & Energy Systems
 
 🔋 **DER Interconnection Impact Study**  
@@ -51,5 +54,5 @@ Generated 2D layout for industrial control panel with terminal wiring and I/O mo
 ## 🌐 Links
 
 - 📌 [LinkedIn](https://www.linkedin.com/in/minje-kim-cswe-01182a158/)  
-- 🌍 [Portfolio Website](https://yourwebsite.com)  
+- 🌍 [Portfolio Website](https://minjekim7788.github.io/engineering-portfolio/)  
 - 📧 Email: kmj7222@gmail.com
