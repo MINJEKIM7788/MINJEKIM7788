@@ -24,7 +24,7 @@
 | Motors draw reactive power as well as real power, and this makes the supply current larger. This page sizes a capacitor bank that supplies part of the reactive power next to the load. | An overcurrent relay watches the current in a power line and opens a breaker when the current is too high. This page shows how fault current, current transformer, pickup and time dial set the time before it trips. | A steam power plant boils water, expands the steam in a turbine and turns it back into water. This page shows how the enthalpy at each point gives the efficiency of the ideal cycle. |
 | [▶ Watch the 3D film](https://minjekim7788.github.io/engineering-portfolio/projects/power-factor-correction/#film) | [▶ Watch the 3D film](https://minjekim7788.github.io/engineering-portfolio/projects/inverse-time-relay/#film) | [▶ Watch the 3D film](https://minjekim7788.github.io/engineering-portfolio/projects/rankine-cycle/#film) |
 
-**9 interactive pages so far:** Power systems (3), Protection and faults (2), Renewable energy (2), Machines and drives (1), Mechanical and thermal (1). Last added 2026-12-24. Built with AI help (Claude).
+**62 pages and 38 short 3D films on the site so far.** The daily pages: Power systems (3), Protection and faults (2), Renewable energy (2), Machines and drives (1), Mechanical and thermal (1). Last added 2026-12-24. Built with AI help (Claude).
 <!-- latest:end -->
 
 ---
