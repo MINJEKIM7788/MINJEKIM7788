@@ -33,6 +33,8 @@
 
 ⚡ **[Interactive engineering portfolio](https://minjekim7788.github.io/engineering-portfolio/)**: animated power, electrical and mechanical calculations
 
+🎬 **[Showreel](https://minjekim7788.github.io/engineering-portfolio/#reel)**: the best moments of the 3D films in 84 seconds
+
 🔌 **[Electrical map](https://minjekim7788.github.io/engineering-portfolio/electrical/)**: circuits, wires, electrical code, protection, machines, symbols and key words in one place
 
 📂 **Topic folders**
