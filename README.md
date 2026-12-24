@@ -35,6 +35,14 @@
 
 🔌 **[Electrical map](https://minjekim7788.github.io/engineering-portfolio/electrical/)**: circuits, wires, electrical code, protection, machines, symbols and key words in one place
 
+📂 **Topic folders**
+- [Synchronous generators](https://minjekim7788.github.io/engineering-portfolio/generators/): connect a generator to the grid yourself, without breaking it
+- [Faults and buses](https://minjekim7788.github.io/engineering-portfolio/faults/): put a short circuit on a small grid and watch which breakers open
+- [Nuclear energy](https://minjekim7788.github.io/engineering-portfolio/nuclear/): run a reactor and see why it cannot restart right after a stop
+- [AI glasses for field work](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/): a safety demo, a neural network that reads gauges, and an Android app
+
+💼 **[My work by job type](https://minjekim7788.github.io/engineering-portfolio/jobs/)**: pick a kind of job and see the pages that fit, with a one-page PDF
+
 🎮 **Try it yourself**
 - [Grid control room](https://minjekim7788.github.io/engineering-portfolio/labs/control-room/): a 3D game where you keep a city at 60 Hz
 - [Power flow solver](https://minjekim7788.github.io/engineering-portfolio/labs/power-flow/): checked against the published IEEE 14-bus answers
